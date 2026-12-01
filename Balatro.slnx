@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Balatro/Balatro.csproj" />
+  <Project Path="BalatroConsole.tests/BalatroConsole.tests..csproj" Id="6503ab51-c836-4fc5-b96d-a7a509dd74f6" />
+</Solution>
