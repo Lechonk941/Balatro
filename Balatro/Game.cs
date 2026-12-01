@@ -16,4 +16,3 @@ namespace Balatro
         }
     }
 }
-jj
