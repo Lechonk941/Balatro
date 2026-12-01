@@ -13,6 +13,8 @@ namespace Balatro
             Console.WriteLine("Game started!");
             Console.WriteLine("Available cards: " + MyDeck.AvailableCount);
             Console.WriteLine("Drawn cards: " + MyDeck.DrawnCount);
+            Console.WindowHeight = 40;
         }
     }
 }
+

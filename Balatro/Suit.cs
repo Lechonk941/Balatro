@@ -10,5 +10,6 @@ namespace Balatro
         DIAMONDS,
         CLUBS,
         SPADES
+           
     }
 }
